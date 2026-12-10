@@ -6,7 +6,7 @@ Home page for Lamest Games — free, open-source browser games built as a hobby 
 Live at **https://etownson.github.io/lamest-games/**
 
 ## Games
-- [Ultra Ultralights](https://etownson.github.io/ultralight-racing/) — ultralight racing, combat, and free flight
+- [Ultra Ultralights](https://etownson.github.io/ultra-ultralights/) — ultralight racing, combat, and free flight
 - [Neon Wars](https://etownson.github.io/neon-wars/) — Geometry Wars–inspired twin-stick shooter
 - [VoxelVerse](https://etownson.github.io/voxelcraft-ds/) — first-person voxel survival with a story and co-op
 - [Neon Wizard](https://etownson.github.io/neon-pinball/) — neon pinball with a built-in table editor

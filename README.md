@@ -3,14 +3,14 @@
 The name is a joke. The games aren't.
 
 Home page for Lamest Games — free, open-source browser games built as a hobby with AI.
-Live at **https://etownson.github.io/lamest-games/**
+Live at **https://lamest.games/**
 
 ## Games
-- [Ultra Ultralights](https://etownson.github.io/ultra-ultralights/) — ultralight racing, combat, and free flight
-- [Neon Wars](https://etownson.github.io/neon-wars/) — Geometry Wars–inspired twin-stick shooter
-- [VoxelVerse](https://etownson.github.io/voxelcraft-ds/) — first-person voxel survival with a story and co-op
-- [Neon Wizard](https://etownson.github.io/neon-pinball/) — neon pinball with a built-in table editor
-- [Muppetzilla](https://etownson.github.io/muppetzilla/) — two 80-foot puppets brawling in Midtown, with a physics lab
+- [Ultra Ultralights](https://ultra-ultralights.lamest.games/) — ultralight racing, combat, and free flight
+- [Neon Wars](https://neon-wars.lamest.games/) — Geometry Wars–inspired twin-stick shooter
+- [VoxelVerse](https://voxelverse.lamest.games/) — first-person voxel survival with a story and co-op
+- [Neon Wizard](https://neon-wizard.lamest.games/) — neon pinball with a built-in table editor
+- [Muppetzilla](https://muppetzilla.lamest.games/) — two 80-foot puppets brawling in Midtown, with a physics lab
 
 ## Videos
 - [Hyperbolic Holdings](https://youtu.be/mhf4RhrtxsY) — satirical animated explainer

@@ -16,6 +16,24 @@ Live at **https://lamest.games/**
 - [Hyperbolic Holdings](https://youtu.be/mhf4RhrtxsY) — satirical animated explainer
 - [Fire Together](https://youtu.be/xicAxmIlMpA) — a brief history of thinking machines (17-min animated documentary)
 
+## Hosting
+Each game lives in its own repo, served by GitHub Pages on a `lamest.games` subdomain:
+
+| Game | URL | Repo |
+|---|---|---|
+| Ultra Ultralights | ultra-ultralights.lamest.games | [ultra-ultralights](https://github.com/etownson/ultra-ultralights) |
+| Neon Wars | neon-wars.lamest.games | [neon-wars](https://github.com/etownson/neon-wars) |
+| VoxelVerse | voxelverse.lamest.games | [voxelcraft-ds](https://github.com/etownson/voxelcraft-ds) |
+| Neon Wizard | neon-wizard.lamest.games | [neon-pinball](https://github.com/etownson/neon-pinball) |
+| Muppetzilla | muppetzilla.lamest.games | [muppetzilla](https://github.com/etownson/muppetzilla) |
+
+To add a game:
+1. In Cloudflare DNS, add a `CNAME` record from the subdomain to `etownson.github.io`, set to **DNS only** (grey cloud) so GitHub can issue the HTTPS certificate.
+2. In the game repo, set the subdomain under Settings → Pages → Custom domain. This commits a `CNAME` file. Turn on **Enforce HTTPS** once the certificate is ready.
+3. Add the game's card to `index.html` and its link to this README.
+
+The old `etownson.github.io/<repo>/` URLs redirect to the subdomains.
+
 Bugs and ideas: [Discussions](https://github.com/etownson/lamest-games/discussions)
 
 Licensed under the MIT License.
